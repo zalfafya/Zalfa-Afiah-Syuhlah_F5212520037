@@ -1,5 +1,4 @@
-# 📊 Pengaruh TPT dan IPM terhadap Tingkat Kemiskinan
-### di Provinsi Sulawesi Tengah (2018–2025)
+# 📊 Pengaruh TPT dan IPM terhadap Tingkat Kemiskinan di Provinsi Sulawesi Tengah (2018–2025)
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-orange?logo=scikit-learn&logoColor=white)
